@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+let students = ["Ali", "Ahmed", "Sara", "Bilal", "Ayesha"];
+
+document.write(students + "<br><br>");
+
+document.write(students[2] + "<br><br>");
+
+students.push("Usman");
+document.write(students + "<br><br>");
+
+students.pop();
+document.write(students + "<br><br>");
+
+students.unshift("Zain");
+document.write(students + "<br><br>");
+
+students.shift();
+document.write(students + "<br><br>");
+
+document.write(students.length + "<br><br>");
+
+document.write(students.indexOf("Ahmed") + "<br><br>");
+
+document.write(students.includes("Sara") + "<br><br>");
+
+let firstTwo = students.slice(0,2);
+document.write(firstTwo + "<br><br>");
+
+students.splice(1,1);
+document.write(students + "<br><br>");
+
+document.write(students.join(" - ") + "<br><br>");
+
+students.reverse();
+document.write(students + "<br><br>");
+
+students.sort();
+document.write(students + "<br><br>");
+</script>
+
+<hr>
+
+<script>
+let products = ["Laptop", "Mobile", "Keyboard", "Mouse", "Monitor"];
+
+products.push("Printer");
+products.pop();
+products.sort();
+
+document.write(products);
+</script>
+
+</body>
+</html>
